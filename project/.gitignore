@@ -1,0 +1,2 @@
+/guestbook/.env
+/guestbook/k8s/secret.yaml
